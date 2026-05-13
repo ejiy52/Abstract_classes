@@ -43,12 +43,11 @@ public class Main {
                                 "2. Всыпать овсяные хлопья и варить на медленном огне 10 минут, помешивая. " +
                                 "3. Снять с огня, добавить сливочное масло и дать настояться под крышкой.")
         );
-        // print
+
         dishes.forEach(s -> {
             s.showIngredients();
             s.showRecipe();
             System.out.println();
         });
-        // new text
     }
 }
