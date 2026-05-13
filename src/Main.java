@@ -11,12 +11,6 @@ public class Main {
 //        figures[1] = new Rect(1.0, "Чёрный", 0, 0, 15, 15);
 //        figures[2] = new Ellipse2D(1.5, "Зелёный", 5, 5, 10);
 
-        // Using methods
-//        for (Geom s: figures) {
-//            s.draw();
-//            System.out.println();
-//        }
-
         // Another method
 //        List<Geom> figures = List.of(
 //                new Line(2.5, "Синий", 0, 0, 1, 1),
@@ -49,11 +43,12 @@ public class Main {
                                 "2. Всыпать овсяные хлопья и варить на медленном огне 10 минут, помешивая. " +
                                 "3. Снять с огня, добавить сливочное масло и дать настояться под крышкой.")
         );
-
+        // print
         dishes.forEach(s -> {
             s.showIngredients();
             s.showRecipe();
             System.out.println();
         });
+        // new text
     }
 }
